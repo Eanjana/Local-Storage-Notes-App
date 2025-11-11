@@ -1,0 +1,70 @@
+.notes-list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width:100%;
+    max-width: 600px;
+    margin:0 auto;
+    align-items: center;
+
+    h2{
+        font-size: 1.3rem;
+        color:#444;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .note-card{
+        width: 100%;
+        background: white;
+        padding: 16px 20px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        text-align: left;
+
+        &:hover{
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+        }
+
+        h3{
+            color:#8585e4 ;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+    
+        p{
+            color: #867aa2;
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+   
+        button{
+            margin-right: 10px;
+            padding: 7px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-right: 8px;
+            transition:all 0.25s ease;
+        
+            &:first-of-type{
+                background: #43af6d;
+                color: white;
+            }
+            &:last-of-type{
+                background: #ea4b5b;
+                color: white;
+            }
+            &:hover{
+                opacity: 0.9;
+                transform: scale(1.03);
+            }
+        }
+    }
+}

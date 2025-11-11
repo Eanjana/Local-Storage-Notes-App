@@ -1,0 +1,13 @@
+<div class="notes-list">
+    <h2>All Notes</h2>
+
+    @for (note of notes; track note.id){
+        <div class="note-card">
+            <h3>{{ note.title }}</h3>
+            <p>{{ note.content }}</p>
+            <button (click)="editNote(note)">Edit</button>
+            <button (click)="deleteNote(note.id)">Delete</button>
+        </div>
+    }
+</div>
+    

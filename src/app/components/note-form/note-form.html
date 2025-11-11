@@ -1,0 +1,9 @@
+<div class="note-form">
+    <h2>{{editNote ? 'Edit Note' : 'Add Note'}}</h2>
+
+    <input [(ngModel)]="title" placeholder="Enter title..." />
+    <textarea [(ngModel)]="content" placeholder="Enter content..."></textarea>
+    <button (click)="saveNote()">
+        {{ editNote ? 'Update Note' : 'Add Note' }}
+    </button>
+</div>
